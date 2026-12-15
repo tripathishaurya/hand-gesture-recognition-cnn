@@ -1,0 +1,38 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset - never upload
+data/raw/
+data/processed/
+
+# Trained models
+models/
+*.h5
+*.keras
+*.weights.h5
+
+# macOS
+.DS_Store
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Temporary files
+*.log
+
+# Generated binary evaluation files
+results/metrics/*.npz
+
+# Python cache directories
+**/__pycache__/
+
